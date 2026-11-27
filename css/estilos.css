@@ -1,0 +1,515 @@
+
+/* ==========================
+   CONFIGURACIÓN GENERAL
+========================== */
+
+:root {
+    --verde: #10271e;
+    --verde-claro: #1c3b2d;
+    --beige: #e8dcc5;
+    --crema: #f5ebdc;
+    --dorado: #b89a5b;
+    --texto: #22231e;
+    --blanco: #fffaf2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 30px;
+}
+
+body {
+    background-color: #d9c6a5;
+    color: var(--texto);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 20px;
+    line-height: 1.55;
+}
+
+/* ==========================
+   PORTADA
+========================== */
+
+.hero {
+    min-height: 440px;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(rgba(8, 22, 16, 0.82), rgba(8, 22, 16, 0.93)),
+        url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+    color: var(--crema);
+    border-bottom: 5px solid var(--dorado);
+}
+
+.navbar {
+    width: 92%;
+    margin: auto;
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    font-size: 35px;
+    color: var(--dorado);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--crema);
+    border: 1px solid rgba(232, 220, 185, 0.6);
+    padding: 7px 15px;
+    border-radius: 30px;
+    transition: 0.3s;
+    font-size: 18px;
+}
+
+.nav-links a:hover {
+    color: var(--verde);
+    background: var(--crema);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    color: var(--crema);
+    border: 1px solid var(--dorado);
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 45px 20px 75px;
+}
+
+.ornament {
+    color: var(--dorado);
+    font-size: 28px;
+    letter-spacing: 6px;
+}
+
+.hero-content h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(55px, 9vw, 105px);
+    font-weight: 500;
+    letter-spacing: 4px;
+    line-height: 1.1;
+    margin: 8px 0;
+}
+
+.hero-content p {
+    font-size: 28px;
+    font-style: italic;
+    margin-bottom: 28px;
+}
+
+.hero-button {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--verde);
+    background: var(--crema);
+    padding: 12px 28px;
+    border-radius: 40px;
+    font-weight: bold;
+    border: 1px solid var(--dorado);
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: var(--dorado);
+    transform: translateY(-3px);
+}
+
+/* ==========================
+   SECCIONES Y TARJETAS
+========================== */
+
+main {
+    width: 94%;
+    max-width: 1450px;
+    margin: 35px auto;
+}
+
+.history-card,
+.about-section {
+    background:
+        linear-gradient(rgba(245, 235, 220, 0.96), rgba(245, 235, 220, 0.96)),
+        url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80");
+    border: 1px solid #c1a779;
+    border-radius: 25px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 22px rgba(39, 30, 15, 0.20);
+}
+
+.section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--verde);
+    color: var(--crema);
+    padding: 7px 25px;
+    border-radius: 50px;
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.section-label span {
+    color: var(--dorado);
+    font-size: 27px;
+}
+
+.card-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.card-content.reverse {
+    flex-direction: row-reverse;
+}
+
+.history-image {
+    width: 46%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 3px solid #d0b47a;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.text-content {
+    flex: 1;
+}
+
+.text-content h2,
+.about-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 35px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    color: var(--verde);
+}
+
+.gold-line {
+    display: block;
+    width: 90px;
+    height: 3px;
+    background: var(--dorado);
+    margin: 12px 0 20px;
+}
+
+.text-content p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #395b42;
+    transition: 0.3s;
+}
+
+.read-more:hover {
+    color: #98773e;
+    transform: translateX(4px);
+}
+
+/* ==========================
+   NOSOTROS
+========================== */
+
+.about-content {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    padding: 25px 30px;
+    position: relative;
+}
+
+.about-decoration {
+    font-family: "Playfair Display", serif;
+    color: var(--dorado);
+    font-size: 100px;
+    line-height: 0.8;
+}
+
+.about-content h2 {
+    font-size: 60px;
+    margin-top: 15px;
+}
+
+.center-line {
+    margin: 18px auto 30px;
+}
+
+.about-content p {
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.signature {
+    font-style: italic;
+    font-size: 24px;
+    color: #806a3f;
+    margin-top: 30px;
+}
+
+/* ==========================
+   PIE DE PÁGINA
+========================== */
+
+.footer {
+    background:
+        linear-gradient(rgba(10, 28, 19, 0.96), rgba(10, 28, 19, 0.98)),
+        url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1400&q=80");
+    color: var(--crema);
+    text-align: center;
+    padding: 45px 20px 20px;
+    border-top: 5px solid var(--dorado);
+}
+
+.footer-ornament {
+    color: var(--dorado);
+    font-size: 24px;
+    letter-spacing: 5px;
+}
+
+.footer h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+.footer > p {
+    font-size: 22px;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.whatsapp-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    background: #126b3b;
+    border: 2px solid #d4bd87;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-size: 23px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp-button:hover {
+    background: #18864c;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.whatsapp-icon {
+    font-size: 32px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(210, 190, 140, 0.4);
+    margin-top: 40px;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 16px;
+}
+
+.footer-bottom a {
+    color: var(--dorado);
+    text-decoration: none;
+}
+
+/* ==========================
+   ANIMACIONES
+========================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==========================
+   RESPONSIVE / CELULARES
+========================== */
+
+@media (max-width: 950px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        text-align: center;
+    }
+
+    .card-content,
+    .card-content.reverse {
+        flex-direction: column;
+    }
+
+    .history-image {
+        width: 100%;
+        height: 300px;
+    }
+
+    .text-content {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 18px;
+    }
+
+    .hero {
+        min-height: 390px;
+    }
+
+    .navbar {
+        width: 90%;
+        padding: 18px 0;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .hero-content {
+        padding: 50px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+    .hero-content p {
+        font-size: 22px;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .history-card,
+    .about-section {
+        padding: 16px;
+        border-radius: 18px;
+    }
+
+    .section-label {
+        font-size: 19px;
+        padding: 6px 15px;
+    }
+
+    .history-image {
+        height: 230px;
+    }
+
+    .text-content h2 {
+        font-size: 29px;
+    }
+
+    .about-content {
+        padding: 15px 5px;
+    }
+
+    .about-content h2 {
+        font-size: 45px;
+    }
+
+    .about-content p {
+        font-size: 20px;
+    }
+
+    .whatsapp-button {
+        font-size: 17px;
+        padding: 12px 18px;
+        gap: 8px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Reduce motion */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
